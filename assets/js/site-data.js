@@ -144,7 +144,7 @@ window.SITE_DATA = {
   resume: {
     title: "Resume",
     eyebrow: "EXPERIENCE",
-    cv: "assets/docs/nathan-pacey-cv.pdf",
+    cv: "assets/docs/nathan-pacey-cv.pdf?v=20261213",
     experience: [
       {
         title: "Quantum Error Correction Researcher",
@@ -155,9 +155,9 @@ window.SITE_DATA = {
         logoWidth: 168,
         logoHeight: 55,
         bullets: [
-          "Developed novel quantum error correction algorithms for 2D Penning trap arrays using surface, color, and quantum low-density parity-check (qLDPC) codes.",
-          "Built a Stim-based simulator generating and benchmarking diverse colour codes and configurations, with a custom ion-trap physical noise model covering motional heating, laser noise, and magnetic-field fluctuations.",
-          "Co-design hardware and codes with experimental and theory teams; integrate optimized protocols into hardware schedulers and compilers."
+          "Developed QEC protocols for 2D Penning-trap arrays: tesseract, colour and quantum low-density parity-check (qLDPC) codes, including the Gross code.",
+          "Built a Stim framework for circuit generation and decoder benchmarking; evaluated logical error rates, suppression factors and thresholds under hardware-specific noise.",
+          "Modelled motional heating, cooling and laser noise; co-designed circuit scheduling, routing and compilation with experimental and theory teams."
         ]
       },
       {
