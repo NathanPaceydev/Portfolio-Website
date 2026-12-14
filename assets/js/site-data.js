@@ -144,7 +144,7 @@ window.SITE_DATA = {
   resume: {
     title: "Resume",
     eyebrow: "EXPERIENCE",
-    cv: "assets/docs/nathan-pacey-cv.pdf?v=20261213",
+    cv: "assets/docs/nathan-pacey-cv.pdf?v=20261214",
     experience: [
       {
         title: "Quantum Error Correction Researcher",
